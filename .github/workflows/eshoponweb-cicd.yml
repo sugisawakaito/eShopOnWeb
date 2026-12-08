@@ -6,7 +6,7 @@ on: [push, workflow_dispatch]
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
   RESOURCE-GROUP: rg-eshoponweb-kaito
-  LOCATION: japaneast
+  LOCATION: eastasia
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 049fb345-b22d-4484-ba98-fa6f409bb340
   WEBAPP-NAME: eshoponweb-webapp-kaito
